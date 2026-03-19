@@ -1,0 +1,12 @@
+data/
+datasets/
+*.zip
+*.h5
+*.pkl
+*.pt
+*.onnx
+*.jpg
+*.png
+*.jpeg
+*.mp4
+models/
